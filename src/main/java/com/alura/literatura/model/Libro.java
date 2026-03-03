@@ -70,7 +70,12 @@ public class Libro {
 
     @Override
     public String toString() {
-        return String.format("----- LIBRO -----\nTítulo: %s\nAutor: %s\nIdioma: %s\nDescargas: %.2f\n-----------------",
+        return String.format("----- LIBRO -----" +
+                        "\nTítulo: %s" +
+                        "\nAutor: %s" +
+                        "\nIdioma: %s" +
+                        "\nDescargas: %.2f" +
+                        "\n-----------------",
                 titulo, (autor != null ? autor.getNombre() : "Desconocido"), idioma, numeroDeDescargas);
     }
 }
